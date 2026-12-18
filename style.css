@@ -90,3 +90,10 @@ footer { padding:22px 0 calc(21px + env(safe-area-inset-bottom)); color:#85866d;
   .platform-label { flex-wrap:wrap; white-space:normal; }
   .platform-card > span:last-child { min-width:0; overflow-wrap:anywhere; }
 }
+/* Use the intro-to-first-heading spacing for every stacked group. */
+@media (max-width:779px) {
+  .results { --mobile-section-space:18px; }
+  .result-intro { margin-bottom:var(--mobile-section-space); }
+  .platform-column + .platform-column,
+  .platform-section + .platform-section { margin-top:var(--mobile-section-space); }
+}
