@@ -101,3 +101,10 @@ footer { padding:22px 0 calc(21px + env(safe-area-inset-bottom)); color:#85866d;
   .platform-label-note { font-size:11px; line-height:1.35; }
   .platform-list-split > .platform-list + .platform-list { border-top:0; }
 }
+
+/* Keep the signature at the bottom of short installed phone pages,
+   without pinning it over long results or changing browser/desktop layout. */
+@media (display-mode: standalone) and (pointer: coarse) and (max-width: 559px) {
+  body { display: flex; flex-direction: column; }
+  body > footer { margin-top: auto; flex-shrink: 0; }
+}
