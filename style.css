@@ -92,8 +92,12 @@ footer { padding:22px 0 calc(21px + env(safe-area-inset-bottom)); color:#85866d;
 }
 /* Use the intro-to-first-heading spacing for every stacked group. */
 @media (max-width:779px) {
-  .results { --mobile-section-space:18px; }
+  .results { --mobile-section-space:24px; }
   .result-intro { margin-bottom:var(--mobile-section-space); }
   .platform-column + .platform-column,
   .platform-section + .platform-section { margin-top:var(--mobile-section-space); }
+  .platform-label { line-height:1.35; margin-bottom:10px; }
+  .platform-label-title { font-size:14px; line-height:1.35; }
+  .platform-label-note { font-size:11px; line-height:1.35; }
+  .platform-list-split > .platform-list + .platform-list { border-top:0; }
 }
