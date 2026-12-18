@@ -69,3 +69,23 @@ footer { padding:22px 0 calc(21px + env(safe-area-inset-bottom)); color:#85866d;
   .platform-column-resources { grid-column:2; grid-row:2; }
   .platform-column-online { grid-column:3 / span 2; grid-row:2; }
 }
+
+/* Keep iPhone search focus at the normal viewport scale. */
+@media (max-width:779px), (max-width:950px) and (hover:none) and (pointer:coarse) {
+  html, body {
+    width:100%;
+    max-width:100%;
+    height:auto;
+    overflow-x:hidden;
+    overflow-x:clip;
+    overflow-y:visible;
+    overscroll-behavior-x:none;
+    -webkit-text-size-adjust:100%;
+  }
+  .app-shell, .search-box { max-width:100%; min-width:0; }
+  .search-box input { width:0; min-width:0; font-size:16px; }
+  .search-box > button[type="submit"] { flex:none; }
+  .recent-searches, .results { max-width:100%; min-width:0; }
+  .platform-label { flex-wrap:wrap; white-space:normal; }
+  .platform-card > span:last-child { min-width:0; overflow-wrap:anywhere; }
+}
